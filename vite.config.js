@@ -6,7 +6,10 @@ export default defineConfig({
     rollupOptions: {
       input: {
         home: resolve(process.cwd(), 'index.html'),
-        drive: resolve(process.cwd(), 'drive.html')
+        drive: resolve(process.cwd(), 'drive.html'),
+        editor: resolve(process.cwd(), 'editor.html'),
+        signin: resolve(process.cwd(), 'signin.html'),
+        settings: resolve(process.cwd(), 'settings.html')
       }
     }
   }
