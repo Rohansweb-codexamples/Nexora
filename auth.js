@@ -13,7 +13,7 @@ function mountAuth() {
   if (!trigger) return;
   trigger.addEventListener('click', () => {
     if (currentUser) showAccountMenu(trigger);
-    else location.href='/signin.html';
+    else location.href='/signin/';
   });
   const modal = document.createElement('div');
   modal.className = 'auth-backdrop';
