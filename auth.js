@@ -13,7 +13,7 @@ function mountAuth() {
   if (!trigger) return;
   trigger.addEventListener('click', () => {
     if (currentUser) showAccountMenu(trigger);
-    else openAuth();
+    else location.href='/signin.html';
   });
   const modal = document.createElement('div');
   modal.className = 'auth-backdrop';
@@ -50,7 +50,7 @@ function showAccountMenu(trigger) {
   if (old) { old.remove(); return; }
   const menu = document.createElement('div');
   menu.className = 'account-menu'; menu.id = 'accountMenu';
-  menu.innerHTML = `<strong>${escapeHtml(currentUser.email || 'Nexora account')}</strong><small>Signed in</small><button id="signOutButton"><i data-lucide="log-out"></i> Sign out</button>`;
+  menu.innerHTML = `<strong>${escapeHtml(currentUser.email || 'Nexora account')}</strong><small>Signed in</small><a class="account-settings" href="/settings.html"><i data-lucide="settings"></i> Profile & settings</a><button id="signOutButton"><i data-lucide="log-out"></i> Sign out</button>`;
   trigger.parentElement.append(menu);
   menu.querySelector('#signOutButton').addEventListener('click', async () => {
     const { error } = await supabase.auth.signOut();
