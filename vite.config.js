@@ -9,6 +9,7 @@ export default defineConfig({
         drive: resolve(process.cwd(), 'drive.html'),
         editor: resolve(process.cwd(), 'editor.html'),
         signin: resolve(process.cwd(), 'signin.html'),
+        signinRoute: resolve(process.cwd(), 'signin/index.html'),
         settings: resolve(process.cwd(), 'settings.html')
       }
     }
