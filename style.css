@@ -50,3 +50,5 @@ footer{text-align:center;color:#9aa3af;font-size:12px;padding:30px}
 .account-menu button{display:flex;align-items:center;gap:9px;border:0;background:#f5f7fb;border-radius:9px;padding:10px;margin-top:8px;text-align:left;color:#344054}
 .top-actions,.top{position:relative}
 @media(max-width:500px){.auth-dialog{padding:27px 22px}.auth-dialog h2{font-size:24px}}
+
+.account-settings{display:flex;align-items:center;gap:9px;text-decoration:none;color:#344054;background:#f5f7fb;border-radius:9px;padding:10px;margin-top:8px;font-size:13px}.account-settings .lucide{width:16px;height:16px}
