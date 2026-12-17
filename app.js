@@ -1,7 +1,6 @@
-import { createIcons, House, Folder, Star, Clock3, Users, Plus, Search, CircleHelp, Grid3x3, UserRound, FileText, Table, ListChecks, Video, Image, Presentation, CalendarDays, NotebookPen, Sparkles, Files } from 'lucide';
+import { createIcons, icons } from 'lucide';
 import './auth.js';
 
-const icons = { House, Folder, Star, Clock3, Users, Plus, Search, CircleHelp, Grid3x3, UserRound, FileText, Table, ListChecks, Video, Image, Presentation, CalendarDays, NotebookPen, Sparkles, Files };
 function renderIcons() { createIcons({ icons, attrs: { 'stroke-width': 1.8 } }); }
 renderIcons();
 const toastEl=document.getElementById('toast');let toastTimer;
