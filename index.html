@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8faff">
+<title>Nexora — Everything, connected</title>
+<meta name="description" content="Nexora brings your files, documents, forms and creative work together in one connected workspace.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{font-family:"Google Sans",Inter,Arial,sans-serif;color:#202124;background:#f8faff;font-synthesis:none;text-rendering:optimizeLegibility;--blue:#1a73e8;--ink:#202124;--muted:#687386;--line:#e5eaf2;--surface:#fff;--soft:#edf3fe}
+*{box-sizing:border-box}body{margin:0;min-height:100vh}button,input{font:inherit}button{cursor:pointer}
+.shell{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
+.sidebar{background:#fff;border-right:1px solid var(--line);padding:24px 16px;display:flex;flex-direction:column;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;padding:0 12px;color:var(--ink);font-size:23px;font-weight:700;letter-spacing:-1px}.brand-mark{width:34px;height:34px;border-radius:11px;background:conic-gradient(from 210deg,#4285f4 0 27%,#34a853 27% 48%,#fbbc04 48% 69%,#ea4335 69% 84%,#4285f4 84%);position:relative}.brand-mark:after{content:"";position:absolute;inset:8px;background:white;border-radius:5px}
+.new-btn{border:0;background:#e8f0fe;color:#174ea6;border-radius:16px;padding:14px 18px;display:flex;align-items:center;gap:12px;font-weight:600;box-shadow:0 1px 3px #00000012;margin:0 5px}.new-btn span{font-size:23px;font-weight:400}
+.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;text-align:left;padding:11px 14px;border-radius:25px;color:#536071;display:flex;gap:14px;align-items:center;font-size:14px}.nav button.active{background:#e8f0fe;color:#174ea6;font-weight:600}.nav button:hover{background:#f1f4f9}.nav-ico{width:20px;text-align:center;font-size:17px}.side-bottom{margin-top:auto;color:#8791a1;font-size:12px;padding:12px}
+main{min-width:0}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 42px;border-bottom:1px solid #edf0f5;background:#ffffffb8;backdrop-filter:blur(12px);position:sticky;top:0;z-index:5}.search{width:min(540px,60%);height:46px;background:#edf2fa;border-radius:28px;display:flex;align-items:center;padding:0 18px;gap:12px}.search input{border:0;outline:0;background:transparent;width:100%;font-size:15px;color:var(--ink)}.top-actions{display:flex;align-items:center;gap:14px}.icon-btn{width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:#5f6876;font-size:19px}.icon-btn:hover{background:#eef2f8}.avatar{height:36px;width:36px;border-radius:50%;background:#d3e3fd;color:#174ea6;display:grid;place-items:center;font-weight:700}
+.content{max-width:1220px;margin:0 auto;padding:42px 44px 70px}.welcome{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:32px}.eyebrow{color:#687386;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}.welcome h1{font-size:34px;letter-spacing:-1.2px;margin:8px 0 7px;font-weight:600}.welcome p{margin:0;color:var(--muted);font-size:15px}.date{color:#7a8493;font-size:13px}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:30px 0 15px}.section-head h2{font-size:18px;font-weight:600;margin:0}.section-head button{border:0;background:transparent;color:var(--blue);font-size:13px;font-weight:600}
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.app-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px 18px;min-height:144px;text-align:left;transition:.18s;display:flex;flex-direction:column;align-items:flex-start;gap:12px;color:var(--ink)}.app-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px #24436b12;border-color:#c8d8f3}.app-top{display:flex;align-items:center;justify-content:space-between;width:100%}.app-icon{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;font-size:22px;font-weight:600}.app-card strong{font-size:15px;font-weight:600}.app-card small{font-size:12px;color:#778294;line-height:1.4}
+.blue{background:#e8f0fe;color:#4285f4}.green{background:#e6f4ea;color:#188038}.yellow{background:#fef7e0;color:#b7791f}.red{background:#fce8e6;color:#d93025}.purple{background:#f3e8fd;color:#9334e6}.teal{background:#e0f2f1;color:#008577}.orange{background:#fcefe3;color:#e37400}.slate{background:#edf0f5;color:#526071}
+.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:32px}.empty{display:flex;align-items:center;gap:17px;padding:14px 4px}.empty-art{height:54px;width:54px;border-radius:16px;background:#f1f5fd;display:grid;place-items:center;font-size:25px}.empty strong{font-size:14px}.empty p{margin:5px 0 0;color:#7a8493;font-size:13px}
+footer{text-align:center;color:#9aa3af;font-size:12px;padding:30px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:#263238;color:#fff;padding:12px 18px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+.mobile-menu{display:none}
+@media(max-width:950px){.apps{grid-template-columns:repeat(3,minmax(0,1fr))}.content{padding:32px 28px}.topbar{padding:0 26px}}
+@media(max-width:680px){.shell{display:block}.sidebar{display:none}.topbar{height:68px;padding:0 16px}.search{width:100%;height:42px}.top-actions .icon-btn{display:none}.content{padding:28px 18px 50px}.welcome{display:block}.welcome h1{font-size:29px}.date{display:block;margin-top:12px}.apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.app-card{min-height:132px;padding:15px}.panel{padding:17px}.mobile-menu{display:inline-grid;place-items:center}.brand-mobile{display:flex;align-items:center;gap:8px;font-weight:700;font-size:19px}.brand-mobile .brand-mark{width:29px;height:29px}.topbar{gap:12px}.top-actions{gap:4px}.avatar{flex:none}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark"></span><span>Nexora</span></div>
+  <button class="new-btn" id="newButton"><span>＋</span> Create new</button>
+  <nav class="nav" aria-label="Main navigation">
+    <button class="active" data-filter="all"><span class="nav-ico">⌂</span>Home</button>
+    <button data-filter="files"><span class="nav-ico">◫</span>My workspace</button>
+    <button data-filter="starred"><span class="nav-ico">☆</span>Starred</button>
+    <button data-filter="recent"><span class="nav-ico">◷</span>Recent</button>
+    <button data-filter="shared"><span class="nav-ico">♧</span>Shared with me</button>
+  </nav>
+  <div class="side-bottom">Nexora · Everything, connected</div>
+</aside>
+<main>
+<header class="topbar">
+  <div class="brand-mobile"><span class="brand-mark"></span>Nexora</div>
+  <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search your apps and workspace" aria-label="Search Nexora"></label>
+  <div class="top-actions"><button class="icon-btn" id="helpButton" aria-label="Help">?</button><button class="icon-btn" id="appsButton" aria-label="All apps">⠿</button><div class="avatar" title="Nexora account">N</div></div>
+</header>
+<div class="content">
+  <section class="welcome"><div><div class="eyebrow">Your connected workspace</div><h1>Good to see you.</h1><p>Everything you need, all in one place.</p></div><div class="date" id="today"></div></section>
+  <div class="section-head"><h2>Your apps</h2><button id="allAppsButton">View all apps</button></div>
+  <section class="apps" id="appGrid" aria-label="Nexora applications">
+    <button class="app-card" data-name="Drive" data-desc="Store and organise your files"><span class="app-top"><span class="app-icon blue">◫</span></span><strong>Drive</strong><small>Store and organise your files</small></button>
+    <button class="app-card" data-name="Docs" data-desc="Create beautiful documents"><span class="app-top"><span class="app-icon blue">▤</span></span><strong>Docs</strong><small>Create beautiful documents</small></button>
+    <button class="app-card" data-name="Sheets" data-desc="Work with data and spreadsheets"><span class="app-top"><span class="app-icon green">▦</span></span><strong>Sheets</strong><small>Work with data and spreadsheets</small></button>
+    <button class="app-card" data-name="Forms" data-desc="Build forms and collect responses"><span class="app-top"><span class="app-icon purple">☷</span></span><strong>Forms</strong><small>Build forms and collect responses</small></button>
+    <button class="app-card" data-name="Videos" data-desc="Your video library"><span class="app-top"><span class="app-icon red">▶</span></span><strong>Videos</strong><small>Your video library</small></button>
+    <button class="app-card" data-name="Photos" data-desc="Keep your photos together"><span class="app-top"><span class="app-icon yellow">▧</span></span><strong>Photos</strong><small>Keep your photos together</small></button>
+    <button class="app-card" data-name="Slides" data-desc="Make engaging presentations"><span class="app-top"><span class="app-icon orange">▱</span></span><strong>Slides</strong><small>Make engaging presentations</small></button>
+    <button class="app-card" data-name="Calendar" data-desc="Plan your time"><span class="app-top"><span class="app-icon blue">▦</span></span><strong>Calendar</strong><small>Plan your time</small></button>
+    <button class="app-card" data-name="Meet" data-desc="Video meetings and calls"><span class="app-top"><span class="app-icon green">◉</span></span><strong>Meet</strong><small>Video meetings and calls</small></button>
+    <button class="app-card" data-name="Notes" data-desc="Capture ideas and thoughts"><span class="app-top"><span class="app-icon yellow">▧</span></span><strong>Notes</strong><small>Capture ideas and thoughts</small></button>
+    <button class="app-card" data-name="AI" data-desc="Your intelligent assistant"><span class="app-top"><span class="app-icon purple">✧</span></span><strong>Nexora AI</strong><small>Your intelligent assistant</small></button>
+    <button class="app-card" data-name="More" data-desc="Discover more Nexora tools"><span class="app-top"><span class="app-icon slate">＋</span></span><strong>More apps</strong><small>Discover more Nexora tools</small></button>
+  </section>
+  <section class="panel"><div class="section-head" style="margin:0 0 12px"><h2>Recent workspace</h2><button id="recentButton">Open workspace</button></div><div class="empty"><div class="empty-art">▤</div><div><strong>Your workspace is ready</strong><p>Files and documents you create will appear here.</p></div></div></section>
+  <footer>© <span id="year"></span> Nexora · Everything, connected</footer>
+</div>
+</main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const toastEl=document.getElementById('toast');let toastTimer;
+function toast(message){toastEl.textContent=message;toastEl.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toastEl.classList.remove('show'),2600)}
+const date=new Date();document.getElementById('today').textContent=date.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long',year:'numeric'});document.getElementById('year').textContent=date.getFullYear();
+const cards=[...document.querySelectorAll('.app-card')];const search=document.getElementById('searchInput');
+function filterApps(){const q=search.value.trim().toLowerCase();cards.forEach(card=>card.hidden=!((card.dataset.name+' '+card.dataset.desc).toLowerCase().includes(q)))}
+search.addEventListener('input',filterApps);
+cards.forEach(card=>card.addEventListener('click',()=>{const app=card.dataset.name;if(app==='More'){toast('More Nexora apps are coming soon.');return}toast('Nexora '+app+' is coming soon. Your apps will connect here.')}));
+document.getElementById('newButton').addEventListener('click',()=>toast('Choose an app to start creating. Drive and Docs are coming soon.'));
+document.getElementById('helpButton').addEventListener('click',()=>toast('Nexora Help Centre is coming soon.'));
+document.getElementById('appsButton').addEventListener('click',()=>{document.querySelector('.content').scrollIntoView({behavior:'smooth'});toast('Here are your Nexora apps.')});
+document.getElementById('allAppsButton').addEventListener('click',()=>{search.value='';filterApps();toast('Showing all available Nexora apps.')});
+document.getElementById('recentButton').addEventListener('click',()=>toast('Your workspace will appear here when storage is connected.'));
+document.querySelectorAll('.nav button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const filter=btn.dataset.filter;if(filter==='all'||filter==='files'){search.value='';filterApps()}else{search.value='';filterApps();toast(filter==='starred'?'You have no starred items yet.':filter==='recent'?'Your recent items will appear here.':'Shared items will appear here.')}}));
+</script>
+</body>
+</html>
