@@ -9,8 +9,8 @@ const date=new Date();document.getElementById('today').textContent=date.toLocale
 const cards=[...document.querySelectorAll('.app-card')];const search=document.getElementById('searchInput');
 function filterApps(){const q=search.value.trim().toLowerCase();cards.forEach(card=>card.hidden=!((card.dataset.name+' '+card.dataset.desc).toLowerCase().includes(q)))}
 search.addEventListener('input',filterApps);
-cards.forEach(card=>card.addEventListener('click',()=>{const app=card.dataset.name;if(app==='Drive'){location.href='drive.html';return}if(app==='More'){toast('More Nexora apps are coming soon.');return}toast('Nexora '+app+' is coming soon. Your apps will connect here.')}));
-document.getElementById('newButton').addEventListener('click',()=>toast('Choose an app to start creating. Drive and Docs are coming soon.'));
+cards.forEach(card=>card.addEventListener('click',()=>{const app=card.dataset.name;if(app==='Drive'){location.href='drive.html';return}if(['Docs','Sheets','Slides'].includes(app)){const type={Docs:'Nexora document',Sheets:'Nexora spreadsheet',Slides:'Nexora presentation'}[app];const url=new URL('editor.html',location.href);url.searchParams.set('type',type);url.searchParams.set('name','Untitled '+(app==='Docs'?'document':app==='Sheets'?'spreadsheet':'presentation'));location.href=url.href;return}if(app==='More'){toast('More Nexora apps are coming soon.');return}toast('Nexora '+app+' is coming soon. Your apps will connect here.')}));
+document.getElementById('newButton').addEventListener('click',()=>location.href='drive.html');
 document.getElementById('helpButton').addEventListener('click',()=>toast('Nexora Help Centre is coming soon.'));
 document.getElementById('appsButton').addEventListener('click',()=>{document.querySelector('.content').scrollIntoView({behavior:'smooth'});toast('Here are your Nexora apps.')});
 document.getElementById('allAppsButton').addEventListener('click',()=>{search.value='';filterApps();toast('Showing all available Nexora apps.')});
