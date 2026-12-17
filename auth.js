@@ -32,7 +32,7 @@ function mountAuth() {
       </form>
       <button class="auth-reset" id="authReset">Forgot password?</button>
       <p class="auth-message" id="authMessage" role="status"></p>
-      <p class="auth-config" id="authConfig" hidden>Supabase is not connected yet. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to your Vercel environment variables, then redeploy.</p>
+      <p class="auth-config" id="authConfig" hidden>Supabase is not connected yet. Add VITE_SUPABASE_URL and VITE_SUPABASE_PUBLISHABLE_KEY to your Vercel environment variables, then redeploy.</p>
       <p class="auth-terms">By continuing, you agree to use Nexora responsibly.</p>
     </section>`;
   document.body.append(modal);
