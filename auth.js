@@ -1,7 +1,7 @@
 import { supabase, supabaseConfigured } from './supabase.js';
-import { createIcons, UserRound, LogOut, X, Mail, Lock, LoaderCircle } from 'lucide';
+import { createIcons, icons } from 'lucide';
 
-const iconSet = { UserRound, LogOut, X, Mail, Lock, LoaderCircle };
+const iconSet = icons;
 let currentUser = null;
 
 function addIconMarkup() {
