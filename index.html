@@ -15,40 +15,40 @@
 <div class="shell">
 <aside class="sidebar">
   <div class="brand"><span class="brand-mark"></span><span>Nexora</span></div>
-  <button class="new-btn" id="newButton"><span>＋</span> Create new</button>
+  <button class="new-btn" id="newButton"><i data-lucide="plus"></i> Create new</button>
   <nav class="nav" aria-label="Main navigation">
-    <button class="active" data-filter="all"><span class="nav-ico">⌂</span>Home</button>
-    <button data-filter="files"><span class="nav-ico">◫</span>My workspace</button>
-    <button data-filter="starred"><span class="nav-ico">☆</span>Starred</button>
-    <button data-filter="recent"><span class="nav-ico">◷</span>Recent</button>
-    <button data-filter="shared"><span class="nav-ico">♧</span>Shared with me</button>
+    <button class="active" data-filter="all"><i data-lucide="house"></i>Home</button>
+    <button data-filter="files"><i data-lucide="folder"></i>My workspace</button>
+    <button data-filter="starred"><i data-lucide="star"></i>Starred</button>
+    <button data-filter="recent"><i data-lucide="clock-3"></i>Recent</button>
+    <button data-filter="shared"><i data-lucide="users"></i>Shared with me</button>
   </nav>
   <div class="side-bottom">Nexora · Everything, connected</div>
 </aside>
 <main>
 <header class="topbar">
   <div class="brand-mobile"><span class="brand-mark"></span>Nexora</div>
-  <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search your apps and workspace" aria-label="Search Nexora"></label>
-  <div class="top-actions"><button class="icon-btn" id="helpButton" aria-label="Help">?</button><button class="icon-btn" id="appsButton" aria-label="All apps">⠿</button><div class="avatar" title="Nexora account">N</div></div>
+  <label class="search"><i data-lucide="search"></i><input id="searchInput" type="search" placeholder="Search your apps and workspace" aria-label="Search Nexora"></label>
+  <div class="top-actions"><button class="icon-btn" id="helpButton" aria-label="Help"><i data-lucide="circle-help"></i></button><button class="icon-btn" id="appsButton" aria-label="All apps"><i data-lucide="grid-3x3"></i></button><button class="avatar account-button" id="accountButton" aria-label="Sign in to Nexora"><i data-lucide="user-round"></i></button></div>
 </header>
 <div class="content">
   <section class="welcome"><div><div class="eyebrow">Your connected workspace</div><h1>Good to see you.</h1><p>Everything you need, all in one place.</p></div><div class="date" id="today"></div></section>
   <div class="section-head"><h2>Your apps</h2><button id="allAppsButton">View all apps</button></div>
   <section class="apps" id="appGrid" aria-label="Nexora applications">
-    <button class="app-card" data-name="Drive" data-desc="Store and organise your files"><span class="app-top"><span class="app-icon blue">◫</span></span><strong>Drive</strong><small>Store and organise your files</small></button>
-    <button class="app-card" data-name="Docs" data-desc="Create beautiful documents"><span class="app-top"><span class="app-icon blue">▤</span></span><strong>Docs</strong><small>Create beautiful documents</small></button>
-    <button class="app-card" data-name="Sheets" data-desc="Work with data and spreadsheets"><span class="app-top"><span class="app-icon green">▦</span></span><strong>Sheets</strong><small>Work with data and spreadsheets</small></button>
-    <button class="app-card" data-name="Forms" data-desc="Build forms and collect responses"><span class="app-top"><span class="app-icon purple">☷</span></span><strong>Forms</strong><small>Build forms and collect responses</small></button>
-    <button class="app-card" data-name="Videos" data-desc="Your video library"><span class="app-top"><span class="app-icon red">▶</span></span><strong>Videos</strong><small>Your video library</small></button>
-    <button class="app-card" data-name="Photos" data-desc="Keep your photos together"><span class="app-top"><span class="app-icon yellow">▧</span></span><strong>Photos</strong><small>Keep your photos together</small></button>
-    <button class="app-card" data-name="Slides" data-desc="Make engaging presentations"><span class="app-top"><span class="app-icon orange">▱</span></span><strong>Slides</strong><small>Make engaging presentations</small></button>
-    <button class="app-card" data-name="Calendar" data-desc="Plan your time"><span class="app-top"><span class="app-icon blue">▦</span></span><strong>Calendar</strong><small>Plan your time</small></button>
-    <button class="app-card" data-name="Meet" data-desc="Video meetings and calls"><span class="app-top"><span class="app-icon green">◉</span></span><strong>Meet</strong><small>Video meetings and calls</small></button>
-    <button class="app-card" data-name="Notes" data-desc="Capture ideas and thoughts"><span class="app-top"><span class="app-icon yellow">▧</span></span><strong>Notes</strong><small>Capture ideas and thoughts</small></button>
-    <button class="app-card" data-name="AI" data-desc="Your intelligent assistant"><span class="app-top"><span class="app-icon purple">✧</span></span><strong>Nexora AI</strong><small>Your intelligent assistant</small></button>
-    <button class="app-card" data-name="More" data-desc="Discover more Nexora tools"><span class="app-top"><span class="app-icon slate">＋</span></span><strong>More apps</strong><small>Discover more Nexora tools</small></button>
+    <button class="app-card" data-name="Drive" data-desc="Store and organise your files"><span class="app-top"><span class="app-icon blue"><i data-lucide="folder"></i></span></span><strong>Drive</strong><small>Store and organise your files</small></button>
+    <button class="app-card" data-name="Docs" data-desc="Create beautiful documents"><span class="app-top"><span class="app-icon blue"><i data-lucide="file-text"></i></span></span><strong>Docs</strong><small>Create beautiful documents</small></button>
+    <button class="app-card" data-name="Sheets" data-desc="Work with data and spreadsheets"><span class="app-top"><span class="app-icon green"><i data-lucide="table"></i></span></span><strong>Sheets</strong><small>Work with data and spreadsheets</small></button>
+    <button class="app-card" data-name="Forms" data-desc="Build forms and collect responses"><span class="app-top"><span class="app-icon purple"><i data-lucide="list-checks"></i></span></span><strong>Forms</strong><small>Build forms and collect responses</small></button>
+    <button class="app-card" data-name="Videos" data-desc="Your video library"><span class="app-top"><span class="app-icon red"><i data-lucide="video"></i></span></span><strong>Videos</strong><small>Your video library</small></button>
+    <button class="app-card" data-name="Photos" data-desc="Keep your photos together"><span class="app-top"><span class="app-icon yellow"><i data-lucide="image"></i></span></span><strong>Photos</strong><small>Keep your photos together</small></button>
+    <button class="app-card" data-name="Slides" data-desc="Make engaging presentations"><span class="app-top"><span class="app-icon orange"><i data-lucide="presentation"></i></span></span><strong>Slides</strong><small>Make engaging presentations</small></button>
+    <button class="app-card" data-name="Calendar" data-desc="Plan your time"><span class="app-top"><span class="app-icon blue"><i data-lucide="calendar-days"></i></span></span><strong>Calendar</strong><small>Plan your time</small></button>
+    <button class="app-card" data-name="Meet" data-desc="Video meetings and calls"><span class="app-top"><span class="app-icon green"><i data-lucide="video"></i></span></span><strong>Meet</strong><small>Video meetings and calls</small></button>
+    <button class="app-card" data-name="Notes" data-desc="Capture ideas and thoughts"><span class="app-top"><span class="app-icon yellow"><i data-lucide="notebook-pen"></i></span></span><strong>Notes</strong><small>Capture ideas and thoughts</small></button>
+    <button class="app-card" data-name="AI" data-desc="Your intelligent assistant"><span class="app-top"><span class="app-icon purple"><i data-lucide="sparkles"></i></span></span><strong>Nexora AI</strong><small>Your intelligent assistant</small></button>
+    <button class="app-card" data-name="More" data-desc="Discover more Nexora tools"><span class="app-top"><span class="app-icon slate"><i data-lucide="plus"></i></span></span><strong>More apps</strong><small>Discover more Nexora apps</small></button>
   </section>
-  <section class="panel"><div class="section-head" style="margin:0 0 12px"><h2>Recent workspace</h2><button id="recentButton">Open workspace</button></div><div class="empty"><div class="empty-art">▤</div><div><strong>Your workspace is ready</strong><p>Files and documents you create will appear here.</p></div></div></section>
+  <section class="panel"><div class="section-head" style="margin:0 0 12px"><h2>Recent workspace</h2><button id="recentButton">Open workspace</button></div><div class="empty"><div class="empty-art"><i data-lucide="files"></i></div><div><strong>Your workspace is ready</strong><p>Files and documents you create will appear here.</p></div></div></section>
   <footer>© <span id="year"></span> Nexora · Everything, connected</footer>
 </div>
 </main>
