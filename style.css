@@ -16,3 +16,37 @@ footer{text-align:center;color:#9aa3af;font-size:12px;padding:30px}
 .mobile-menu{display:none}
 @media(max-width:950px){.apps{grid-template-columns:repeat(3,minmax(0,1fr))}.content{padding:32px 28px}.topbar{padding:0 26px}}
 @media(max-width:680px){.shell{display:block}.sidebar{display:none}.topbar{height:68px;padding:0 16px}.search{width:100%;height:42px}.top-actions .icon-btn{display:none}.content{padding:28px 18px 50px}.welcome{display:block}.welcome h1{font-size:29px}.date{display:block;margin-top:12px}.apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.app-card{min-height:132px;padding:15px}.panel{padding:17px}.mobile-menu{display:inline-grid;place-items:center}.brand-mobile{display:flex;align-items:center;gap:8px;font-weight:700;font-size:19px}.brand-mobile .brand-mark{width:29px;height:29px}.topbar{gap:12px}.top-actions{gap:4px}.avatar{flex:none}}
+
+/* Consistent Lucide icon system */
+.lucide{width:19px;height:19px;stroke-width:1.8;flex:none;vertical-align:middle}
+.nav button .lucide{width:18px;height:18px;color:currentColor}
+.search>.lucide{color:#64748b;width:19px;height:19px}
+.app-icon .lucide{width:24px;height:24px;stroke-width:1.9}
+.icon-btn{display:grid;place-items:center}
+.avatar.account-button{border:0;cursor:pointer;display:grid;place-items:center;font:600 14px inherit}
+.avatar.account-button .lucide{width:19px;height:19px}
+.account-button.signed-in{font-weight:700}
+.auth-backdrop{position:fixed;inset:0;background:#17243b66;backdrop-filter:blur(5px);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.auth-backdrop.open{display:flex}
+.auth-dialog{width:min(100%,430px);background:#fff;border-radius:26px;padding:34px;box-shadow:0 24px 80px #15274435;position:relative;color:#202124}
+.auth-close{position:absolute;right:17px;top:17px;border:0;background:#f1f4f9;border-radius:50%;width:36px;height:36px;display:grid;place-items:center;color:#536071}
+.auth-brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;margin-bottom:28px}
+.auth-dialog h2{font-size:27px;letter-spacing:-.7px;margin:0 0 7px}
+.auth-intro{color:#687386;font-size:14px;margin:0 0 22px}
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;background:#f1f4f9;border-radius:12px;padding:4px;margin-bottom:20px}
+.auth-tabs button{border:0;background:transparent;padding:10px;border-radius:9px;color:#647084;font-weight:600;font-size:13px}
+.auth-tabs button.selected{background:#fff;color:#174ea6;box-shadow:0 1px 4px #15274418}
+.auth-label{display:grid;gap:7px;font-size:13px;font-weight:600;color:#344054;margin:14px 0}
+.auth-label input{width:100%;border:1px solid #dce3ed;border-radius:12px;padding:13px 14px;font-size:14px;outline:none}
+.auth-label input:focus{border-color:#4285f4;box-shadow:0 0 0 3px #4285f41c}
+.auth-submit{width:100%;border:0;background:#1a73e8;color:white;border-radius:24px;padding:13px;font-weight:600;margin-top:10px}
+.auth-submit:disabled{opacity:.65;cursor:wait}
+.auth-reset{display:block;margin:15px auto 0;border:0;background:none;color:#1a73e8;font-size:13px;font-weight:600}
+.auth-message{min-height:18px;color:#18794e;font-size:13px;line-height:1.5}
+.auth-config{background:#fff7e0;color:#765300;border-radius:12px;padding:12px;font-size:12px;line-height:1.5}
+.auth-terms{font-size:11px;color:#8a94a3;text-align:center;margin:22px 0 0}
+.account-menu{position:absolute;right:0;top:48px;width:240px;background:white;border:1px solid #e4eaf2;box-shadow:0 12px 32px #17243b20;border-radius:14px;padding:15px;z-index:30;display:grid;gap:6px}
+.account-menu strong{font-size:13px;overflow-wrap:anywhere}.account-menu small{font-size:11px;color:#7b8798}
+.account-menu button{display:flex;align-items:center;gap:9px;border:0;background:#f5f7fb;border-radius:9px;padding:10px;margin-top:8px;text-align:left;color:#344054}
+.top-actions,.top{position:relative}
+@media(max-width:500px){.auth-dialog{padding:27px 22px}.auth-dialog h2{font-size:24px}}
