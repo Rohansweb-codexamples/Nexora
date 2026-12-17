@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f7ff">
+  <title>Sign in — Nexora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/account.css">
+</head>
+<body>
+  <main class="account-layout">
+    <section class="account-form-side">
+      <a class="brand" href="/"><span class="brand-mark"></span>Nexora</a>
+      <div class="account-form-wrap">
+        <div class="account-icon"><i data-lucide="user-round"></i></div>
+        <h1 id="heading">Welcome back</h1>
+        <p id="intro">Sign in to continue to your Nexora workspace.</p>
+        <div class="mode-switch">
+          <button class="active" type="button" data-mode="signin">Sign in</button>
+          <button type="button" data-mode="signup">Create account</button>
+        </div>
+        <form id="form">
+          <label>Email<input id="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>Password<input id="password" type="password" minlength="6" autocomplete="current-password" placeholder="Enter your password" required></label>
+          <button class="primary" id="submit" type="submit">Sign in</button>
+        </form>
+        <button class="forgot" id="forgot" type="button">Forgot password?</button>
+        <p id="message" role="status" aria-live="polite"></p>
+        <p class="fine">Your Nexora account keeps your workspace connected across apps.</p>
+      </div>
+      <a class="back" href="/">Back to Nexora</a>
+    </section>
+    <section class="visual-side" aria-label="Nexora workspace">
+      <div class="visual-orb orb-one"></div><div class="visual-orb orb-two"></div>
+      <div class="visual-copy">
+        <div class="mini-brand"><span class="brand-mark"></span>Nexora</div>
+        <h2>Everything you need.<br><span>All connected.</span></h2>
+        <p>One place for your documents, ideas, files and projects.</p>
+        <div class="app-pills"><span>Docs</span><span>Sheets</span><span>Drive</span><span>Slides</span><span>And more</span></div>
+      </div>
+      <div class="visual-footer">Your work, in one place.</div>
+    </section>
+  </main>
+  <script type="module" src="/signin.js"></script>
+</body>
+</html>
