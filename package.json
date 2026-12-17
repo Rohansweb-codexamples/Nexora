@@ -8,6 +8,10 @@
     "build": "vite build",
     "preview": "vite preview"
   },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0",
+    "lucide": "^0.468.0"
+  },
   "devDependencies": {
     "vite": "^6.4.1"
   }
