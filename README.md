@@ -8,6 +8,9 @@ A Google-inspired productivity workspace built with Vite, Supabase and Lucide ic
 
 - `index.html`, `app.js`, `style.css` — home dashboard and app launcher
 - `drive.html`, `drive.js`, `drive.css` — Nexora Drive interface
+- `editor.html`, `editor.js`, `editor.css` — Docs, Sheets, Slides and developer-file editors
+- `signin.html`, `signin.js`, `account.css` — landscape account sign-in and registration
+- `settings.html`, `settings.js`, `settings.css` — profile, password and appearance settings
 - `auth.js`, `supabase.js` — Supabase email/password authentication client
 - `supabase/schema.sql` — starter database tables and row-level security policies
 - `.env.example` — names of the public Supabase environment variables (no real secrets)
@@ -31,6 +34,17 @@ A Google-inspired productivity workspace built with Vite, Supabase and Lucide ic
 5. Redeploy after setting the variables.
 
 Use only the Supabase publishable/anon key in the browser. Never put the `service_role` key in Vercel client variables or GitHub.
+
+## Editors and account pages
+
+- Docs supports rich text formatting and saves edits in browser local storage.
+- Sheets supports an editable cell grid and saves cell values in browser local storage.
+- Slides supports editable slide content, adding slides and slide navigation, saved in browser local storage.
+- HTML, CSS and JavaScript files open in a basic code editor with a preview action.
+- Drive file cards open the matching editor based on file type.
+- The landscape sign-in page uses Supabase email/password authentication. Profile name and password settings use Supabase Auth.
+
+Editor content is currently saved on the device, not yet synchronized to Supabase. Cloud document sync, advanced spreadsheet formulas, full presentation layout tools and a production-grade code editor are future work.
 
 ## What works at this milestone
 
