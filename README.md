@@ -17,7 +17,7 @@ A Google-inspired productivity workspace built with Vite, Supabase and Lucide ic
 
 1. Create a Supabase project.
 2. Copy `.env.example` to `.env`.
-3. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` using your Supabase project URL and publishable/anon key.
+3. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` using your Supabase project URL and publishable/anon key.
 4. Run `npm install` then `npm run dev`.
 
 ## Supabase setup
@@ -27,7 +27,7 @@ A Google-inspired productivity workspace built with Vite, Supabase and Lucide ic
 3. In **Authentication → URL Configuration**, set the Site URL to your deployed Nexora URL and add your local and production URLs to Redirect URLs.
 4. In Vercel → Project → Settings → Environment Variables, add:
    - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_ANON_KEY`
+   - `VITE_SUPABASE_PUBLISHABLE_KEY`
 5. Redeploy after setting the variables.
 
 Use only the Supabase publishable/anon key in the browser. Never put the `service_role` key in Vercel client variables or GitHub.
@@ -44,5 +44,8 @@ Use only the Supabase publishable/anon key in the browser. Never put the `servic
 Drive's existing folder/file interface still uses browser localStorage. It does not yet upload file contents or sync folder/file records to the Supabase tables. The SQL schema is a backend foundation, not proof that cloud Drive sync is already implemented. Mail remains postponed.
 
 ## Vercel
+
+A lightweight serverless health endpoint is available at `/api/health` after deployment. It confirms the Vercel function layer is responding; it does not expose secrets or replace Supabase.
+
 
 Framework: **Vite** · Build command: `npm run build` · Output directory: `dist` · Install command: `npm install`.
